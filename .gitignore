@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.Rproj.user
+.env
+
+# others
+archive/
+input/
+output/
+data/
+.DS_Store
+.code-workspace
